@@ -1,0 +1,2949 @@
+[
+  {
+    "run_id": "lr4-0002",
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": false,
+      "fault": "early_complete",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "summary": {
+      "scenario": "faults-s0",
+      "input_sha256": "c0a58f216e8937f3609b3b1b0889c21586be1b64347abcc320608cc0a09bfbc2",
+      "config": {
+        "allocation": "central",
+        "charging": "priority",
+        "protected": false,
+        "fault": "early_complete",
+        "delay": 1,
+        "bid_window": 3,
+        "ack_timeout": 8,
+        "heartbeat_timeout": 15,
+        "max_attempts": 5,
+        "aging_weight": 20,
+        "fault_start": 20,
+        "outage_duration": 40,
+        "snapshot_interval": 10
+      },
+      "finished": true,
+      "ticks": 296,
+      "tasks_total": 8,
+      "tasks_completed": 8,
+      "tasks_delivered": 8,
+      "tasks_unassignable": 0,
+      "tasks_failed": 0,
+      "tasks_unfinished": 0,
+      "false_completions": 1,
+      "duplicate_deliveries": 0,
+      "invariant_violations": [],
+      "messages_sent": 115,
+      "message_bytes": 20261,
+      "messages_by_kind": {
+        "STATUS": 66,
+        "ASSIGN": 8,
+        "ACCEPT": 8,
+        "COMPLETE": 9,
+        "CHARGE_REQUEST": 8,
+        "CHARGE_GRANT": 8,
+        "CHARGE_RELEASE": 8
+      },
+      "messages_dropped": 0,
+      "allocation_rounds": 0,
+      "retries": 0,
+      "mean_assignment_delay": 41.375,
+      "mean_tardiness": 6.125,
+      "mission_makespan": 231,
+      "actual_makespan": 230,
+      "distance": 220,
+      "charge_wait_ticks": 176,
+      "mean_charge_wait": 20,
+      "max_charge_wait": 38,
+      "charge_wait_std": 2.721655269759086,
+      "charge_wait_jain": 0.9830656741631345,
+      "charge_requests_served": 8,
+      "charge_requests_pending": 0,
+      "max_pending_charge_age": 0,
+      "max_charger_owners": 1,
+      "fault_injected": true,
+      "fault_started_at": 4,
+      "fault_ended_at": null,
+      "recovery_ticks": null,
+      "blocked_events": 1,
+      "tasks": [
+        {
+          "id": "T001",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 1,
+          "completed_at": 5,
+          "delivered_at": 18,
+          "reason": null
+        },
+        {
+          "id": "T002",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 70,
+          "completed_at": 97,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T003",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 73,
+          "completed_at": 102,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T004",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 150,
+          "completed_at": 183,
+          "delivered_at": 167,
+          "reason": null
+        },
+        {
+          "id": "T005",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 123,
+          "completed_at": 148,
+          "delivered_at": 136,
+          "reason": null
+        },
+        {
+          "id": "T006",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 82,
+          "completed_at": 115,
+          "delivered_at": 102,
+          "reason": null
+        },
+        {
+          "id": "T007",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 181,
+          "completed_at": 218,
+          "delivered_at": 200,
+          "reason": null
+        },
+        {
+          "id": "T008",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 204,
+          "completed_at": 231,
+          "delivered_at": 222,
+          "reason": null
+        }
+      ],
+      "robots": [
+        {
+          "id": "R01",
+          "state": "idle",
+          "battery": 60,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 94,
+          "charge_wait_ticks": 56,
+          "mean_charge_wait": 16.666666666666668
+        },
+        {
+          "id": "R02",
+          "state": "idle",
+          "battery": 90,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 70,
+          "charge_wait_ticks": 76,
+          "mean_charge_wait": 23.333333333333332
+        },
+        {
+          "id": "R03",
+          "state": "idle",
+          "battery": 120,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 56,
+          "charge_wait_ticks": 44,
+          "mean_charge_wait": 20
+        }
+      ]
+    },
+    "events": [
+      {
+        "actor": "fault_controller",
+        "event": "fault_injected",
+        "fault": "early_complete",
+        "target": "R01",
+        "tick": 4
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T001",
+        "tick": 5,
+        "verified": false
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T001",
+        "tick": 18
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T002",
+        "tick": 88
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T003",
+        "tick": 88
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T002",
+        "tick": 97,
+        "verified": true
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T003",
+        "tick": 102,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T006",
+        "tick": 102
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T006",
+        "tick": 115,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T005",
+        "tick": 136
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T005",
+        "tick": 148,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T004",
+        "tick": 167
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T004",
+        "tick": 183,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T007",
+        "tick": 200
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T007",
+        "tick": 218,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T008",
+        "tick": 222
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T008",
+        "tick": 231,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "run_id": "lr4-0015",
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "early_complete",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "summary": {
+      "scenario": "faults-s0",
+      "input_sha256": "c0a58f216e8937f3609b3b1b0889c21586be1b64347abcc320608cc0a09bfbc2",
+      "config": {
+        "allocation": "central",
+        "charging": "priority",
+        "protected": true,
+        "fault": "early_complete",
+        "delay": 1,
+        "bid_window": 3,
+        "ack_timeout": 8,
+        "heartbeat_timeout": 15,
+        "max_attempts": 5,
+        "aging_weight": 20,
+        "fault_start": 20,
+        "outage_duration": 40,
+        "snapshot_interval": 10
+      },
+      "finished": true,
+      "ticks": 297,
+      "tasks_total": 8,
+      "tasks_completed": 8,
+      "tasks_delivered": 8,
+      "tasks_unassignable": 0,
+      "tasks_failed": 0,
+      "tasks_unfinished": 0,
+      "false_completions": 0,
+      "duplicate_deliveries": 0,
+      "invariant_violations": [],
+      "messages_sent": 307,
+      "message_bytes": 54581,
+      "messages_by_kind": {
+        "STATUS": 234,
+        "ASSIGN": 8,
+        "ACCEPT": 8,
+        "COMPLETE": 9,
+        "CHARGE_REQUEST": 32,
+        "CHARGE_GRANT": 8,
+        "CHARGE_RELEASE": 8
+      },
+      "messages_dropped": 0,
+      "allocation_rounds": 0,
+      "retries": 0,
+      "mean_assignment_delay": 41.375,
+      "mean_tardiness": 6.125,
+      "mission_makespan": 231,
+      "actual_makespan": 230,
+      "distance": 220,
+      "charge_wait_ticks": 176,
+      "mean_charge_wait": 20,
+      "max_charge_wait": 38,
+      "charge_wait_std": 2.721655269759086,
+      "charge_wait_jain": 0.9830656741631345,
+      "charge_requests_served": 8,
+      "charge_requests_pending": 0,
+      "max_pending_charge_age": 0,
+      "max_charger_owners": 1,
+      "fault_injected": true,
+      "fault_started_at": 4,
+      "fault_ended_at": null,
+      "recovery_ticks": null,
+      "blocked_events": 1,
+      "tasks": [
+        {
+          "id": "T001",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 1,
+          "completed_at": 34,
+          "delivered_at": 18,
+          "reason": null
+        },
+        {
+          "id": "T002",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 70,
+          "completed_at": 97,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T003",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 73,
+          "completed_at": 102,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T004",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 150,
+          "completed_at": 183,
+          "delivered_at": 167,
+          "reason": null
+        },
+        {
+          "id": "T005",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 123,
+          "completed_at": 148,
+          "delivered_at": 136,
+          "reason": null
+        },
+        {
+          "id": "T006",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 82,
+          "completed_at": 115,
+          "delivered_at": 102,
+          "reason": null
+        },
+        {
+          "id": "T007",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 181,
+          "completed_at": 218,
+          "delivered_at": 200,
+          "reason": null
+        },
+        {
+          "id": "T008",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 204,
+          "completed_at": 231,
+          "delivered_at": 222,
+          "reason": null
+        }
+      ],
+      "robots": [
+        {
+          "id": "R01",
+          "state": "idle",
+          "battery": 60,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 94,
+          "charge_wait_ticks": 56,
+          "mean_charge_wait": 16.666666666666668
+        },
+        {
+          "id": "R02",
+          "state": "idle",
+          "battery": 90,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 70,
+          "charge_wait_ticks": 76,
+          "mean_charge_wait": 23.333333333333332
+        },
+        {
+          "id": "R03",
+          "state": "idle",
+          "battery": 120,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 56,
+          "charge_wait_ticks": 44,
+          "mean_charge_wait": 20
+        }
+      ]
+    },
+    "events": [
+      {
+        "actor": "fault_controller",
+        "event": "fault_injected",
+        "fault": "early_complete",
+        "target": "R01",
+        "tick": 4
+      },
+      {
+        "actor": "dispatcher",
+        "event": "false_result_blocked",
+        "task_id": "T001",
+        "tick": 5
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T001",
+        "tick": 18
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T001",
+        "tick": 34,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T002",
+        "tick": 88
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T003",
+        "tick": 88
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T002",
+        "tick": 97,
+        "verified": true
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T003",
+        "tick": 102,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T006",
+        "tick": 102
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T006",
+        "tick": 115,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T005",
+        "tick": 136
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T005",
+        "tick": 148,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T004",
+        "tick": 167
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T004",
+        "tick": 183,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T007",
+        "tick": 200
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T007",
+        "tick": 218,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T008",
+        "tick": 222
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T008",
+        "tick": 231,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "run_id": "lr4-0003",
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": false,
+      "fault": "replay",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "summary": {
+      "scenario": "faults-s0",
+      "input_sha256": "c0a58f216e8937f3609b3b1b0889c21586be1b64347abcc320608cc0a09bfbc2",
+      "config": {
+        "allocation": "central",
+        "charging": "priority",
+        "protected": false,
+        "fault": "replay",
+        "delay": 1,
+        "bid_window": 3,
+        "ack_timeout": 8,
+        "heartbeat_timeout": 15,
+        "max_attempts": 5,
+        "aging_weight": 20,
+        "fault_start": 20,
+        "outage_duration": 40,
+        "snapshot_interval": 10
+      },
+      "finished": true,
+      "ticks": 327,
+      "tasks_total": 8,
+      "tasks_completed": 8,
+      "tasks_delivered": 8,
+      "tasks_unassignable": 0,
+      "tasks_failed": 0,
+      "tasks_unfinished": 0,
+      "false_completions": 0,
+      "duplicate_deliveries": 1,
+      "invariant_violations": [],
+      "messages_sent": 128,
+      "message_bytes": 22563,
+      "messages_by_kind": {
+        "STATUS": 74,
+        "ASSIGN": 9,
+        "ACCEPT": 9,
+        "COMPLETE": 9,
+        "CHARGE_REQUEST": 9,
+        "CHARGE_GRANT": 9,
+        "CHARGE_RELEASE": 9
+      },
+      "messages_dropped": 0,
+      "allocation_rounds": 0,
+      "retries": 0,
+      "mean_assignment_delay": 61,
+      "mean_tardiness": 15.625,
+      "mission_makespan": 262,
+      "actual_makespan": 261,
+      "distance": 250,
+      "charge_wait_ticks": 222,
+      "mean_charge_wait": 22.666666666666668,
+      "max_charge_wait": 51,
+      "charge_wait_std": 7.801452064903536,
+      "charge_wait_jain": 0.9402328118198326,
+      "charge_requests_served": 9,
+      "charge_requests_pending": 0,
+      "max_pending_charge_age": 0,
+      "max_charger_owners": 1,
+      "fault_injected": true,
+      "fault_started_at": 66,
+      "fault_ended_at": null,
+      "recovery_ticks": null,
+      "blocked_events": 2,
+      "tasks": [
+        {
+          "id": "T001",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 1,
+          "completed_at": 34,
+          "delivered_at": 18,
+          "reason": null
+        },
+        {
+          "id": "T002",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 70,
+          "completed_at": 97,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T003",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 73,
+          "completed_at": 102,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T004",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 181,
+          "completed_at": 214,
+          "delivered_at": 198,
+          "reason": null
+        },
+        {
+          "id": "T005",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 123,
+          "completed_at": 148,
+          "delivered_at": 136,
+          "reason": null
+        },
+        {
+          "id": "T006",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 154,
+          "completed_at": 187,
+          "delivered_at": 174,
+          "reason": null
+        },
+        {
+          "id": "T007",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 204,
+          "completed_at": 241,
+          "delivered_at": 223,
+          "reason": null
+        },
+        {
+          "id": "T008",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 235,
+          "completed_at": 262,
+          "delivered_at": 253,
+          "reason": null
+        }
+      ],
+      "robots": [
+        {
+          "id": "R01",
+          "state": "idle",
+          "battery": 60,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 114,
+          "charge_wait_ticks": 85,
+          "mean_charge_wait": 19.25
+        },
+        {
+          "id": "R02",
+          "state": "idle",
+          "battery": 90,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 80,
+          "charge_wait_ticks": 62,
+          "mean_charge_wait": 18.666666666666668
+        },
+        {
+          "id": "R03",
+          "state": "idle",
+          "battery": 120,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 56,
+          "charge_wait_ticks": 75,
+          "mean_charge_wait": 35.5
+        }
+      ]
+    },
+    "events": [
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T001",
+        "tick": 18
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T001",
+        "tick": 34,
+        "verified": true
+      },
+      {
+        "actor": "fault_controller",
+        "event": "fault_injected",
+        "fault": "replay",
+        "target": "R01",
+        "tick": 66
+      },
+      {
+        "actor": "dispatcher",
+        "event": "message_replayed",
+        "message": {
+          "body": {
+            "attempt": 1,
+            "task": {
+              "deadline": 100,
+              "dropoff": [
+                9,
+                6
+              ],
+              "id": "T001",
+              "pickup": [
+                2,
+                1
+              ],
+              "priority": 0,
+              "release": 0,
+              "weight": 1
+            },
+            "task_id": "T001"
+          },
+          "deliver_at": 67,
+          "kind": "ASSIGN",
+          "receiver": "R01",
+          "sender": "dispatcher",
+          "sent_at": 1,
+          "sequence": 4
+        },
+        "tick": 66
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T001",
+        "tick": 83
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T002",
+        "tick": 88
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T003",
+        "tick": 88
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T002",
+        "tick": 97,
+        "verified": true
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T003",
+        "tick": 102,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T005",
+        "tick": 136
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T005",
+        "tick": 148,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T006",
+        "tick": 174
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T006",
+        "tick": 187,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T004",
+        "tick": 198
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T004",
+        "tick": 214,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T007",
+        "tick": 223
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T007",
+        "tick": 241,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T008",
+        "tick": 253
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T008",
+        "tick": 262,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "run_id": "lr4-0016",
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "replay",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "summary": {
+      "scenario": "faults-s0",
+      "input_sha256": "c0a58f216e8937f3609b3b1b0889c21586be1b64347abcc320608cc0a09bfbc2",
+      "config": {
+        "allocation": "central",
+        "charging": "priority",
+        "protected": true,
+        "fault": "replay",
+        "delay": 1,
+        "bid_window": 3,
+        "ack_timeout": 8,
+        "heartbeat_timeout": 15,
+        "max_attempts": 5,
+        "aging_weight": 20,
+        "fault_start": 20,
+        "outage_duration": 40,
+        "snapshot_interval": 10
+      },
+      "finished": true,
+      "ticks": 297,
+      "tasks_total": 8,
+      "tasks_completed": 8,
+      "tasks_delivered": 8,
+      "tasks_unassignable": 0,
+      "tasks_failed": 0,
+      "tasks_unfinished": 0,
+      "false_completions": 0,
+      "duplicate_deliveries": 0,
+      "invariant_violations": [],
+      "messages_sent": 307,
+      "message_bytes": 54699,
+      "messages_by_kind": {
+        "STATUS": 234,
+        "ASSIGN": 9,
+        "ACCEPT": 8,
+        "COMPLETE": 8,
+        "CHARGE_REQUEST": 32,
+        "CHARGE_GRANT": 8,
+        "CHARGE_RELEASE": 8
+      },
+      "messages_dropped": 0,
+      "allocation_rounds": 0,
+      "retries": 0,
+      "mean_assignment_delay": 41.375,
+      "mean_tardiness": 6.125,
+      "mission_makespan": 231,
+      "actual_makespan": 230,
+      "distance": 220,
+      "charge_wait_ticks": 176,
+      "mean_charge_wait": 20,
+      "max_charge_wait": 38,
+      "charge_wait_std": 2.721655269759086,
+      "charge_wait_jain": 0.9830656741631345,
+      "charge_requests_served": 8,
+      "charge_requests_pending": 0,
+      "max_pending_charge_age": 0,
+      "max_charger_owners": 1,
+      "fault_injected": true,
+      "fault_started_at": 66,
+      "fault_ended_at": null,
+      "recovery_ticks": null,
+      "blocked_events": 1,
+      "tasks": [
+        {
+          "id": "T001",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 1,
+          "completed_at": 34,
+          "delivered_at": 18,
+          "reason": null
+        },
+        {
+          "id": "T002",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 70,
+          "completed_at": 97,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T003",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 73,
+          "completed_at": 102,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T004",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 150,
+          "completed_at": 183,
+          "delivered_at": 167,
+          "reason": null
+        },
+        {
+          "id": "T005",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 123,
+          "completed_at": 148,
+          "delivered_at": 136,
+          "reason": null
+        },
+        {
+          "id": "T006",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 82,
+          "completed_at": 115,
+          "delivered_at": 102,
+          "reason": null
+        },
+        {
+          "id": "T007",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 181,
+          "completed_at": 218,
+          "delivered_at": 200,
+          "reason": null
+        },
+        {
+          "id": "T008",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 204,
+          "completed_at": 231,
+          "delivered_at": 222,
+          "reason": null
+        }
+      ],
+      "robots": [
+        {
+          "id": "R01",
+          "state": "idle",
+          "battery": 60,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 94,
+          "charge_wait_ticks": 56,
+          "mean_charge_wait": 16.666666666666668
+        },
+        {
+          "id": "R02",
+          "state": "idle",
+          "battery": 90,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 70,
+          "charge_wait_ticks": 76,
+          "mean_charge_wait": 23.333333333333332
+        },
+        {
+          "id": "R03",
+          "state": "idle",
+          "battery": 120,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 56,
+          "charge_wait_ticks": 44,
+          "mean_charge_wait": 20
+        }
+      ]
+    },
+    "events": [
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T001",
+        "tick": 18
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T001",
+        "tick": 34,
+        "verified": true
+      },
+      {
+        "actor": "fault_controller",
+        "event": "fault_injected",
+        "fault": "replay",
+        "target": "R01",
+        "tick": 66
+      },
+      {
+        "actor": "dispatcher",
+        "event": "message_replayed",
+        "message": {
+          "body": {
+            "attempt": 1,
+            "task": {
+              "deadline": 100,
+              "dropoff": [
+                9,
+                6
+              ],
+              "id": "T001",
+              "pickup": [
+                2,
+                1
+              ],
+              "priority": 0,
+              "release": 0,
+              "weight": 1
+            },
+            "task_id": "T001"
+          },
+          "deliver_at": 67,
+          "kind": "ASSIGN",
+          "receiver": "R01",
+          "sender": "dispatcher",
+          "sent_at": 1,
+          "sequence": 4
+        },
+        "tick": 66
+      },
+      {
+        "actor": "R01",
+        "event": "replay_blocked",
+        "sequence": 4,
+        "tick": 67
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T002",
+        "tick": 88
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T003",
+        "tick": 88
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T002",
+        "tick": 97,
+        "verified": true
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T003",
+        "tick": 102,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T006",
+        "tick": 102
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T006",
+        "tick": 115,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T005",
+        "tick": 136
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T005",
+        "tick": 148,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T004",
+        "tick": 167
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T004",
+        "tick": 183,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T007",
+        "tick": 200
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T007",
+        "tick": 218,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T008",
+        "tick": 222
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T008",
+        "tick": 231,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "run_id": "lr4-0005",
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": false,
+      "fault": "drop_assign",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "summary": {
+      "scenario": "faults-s0",
+      "input_sha256": "c0a58f216e8937f3609b3b1b0889c21586be1b64347abcc320608cc0a09bfbc2",
+      "config": {
+        "allocation": "central",
+        "charging": "priority",
+        "protected": false,
+        "fault": "drop_assign",
+        "delay": 1,
+        "bid_window": 3,
+        "ack_timeout": 8,
+        "heartbeat_timeout": 15,
+        "max_attempts": 5,
+        "aging_weight": 20,
+        "fault_start": 20,
+        "outage_duration": 40,
+        "snapshot_interval": 10
+      },
+      "finished": false,
+      "ticks": 800,
+      "tasks_total": 8,
+      "tasks_completed": 7,
+      "tasks_delivered": 7,
+      "tasks_unassignable": 0,
+      "tasks_failed": 0,
+      "tasks_unfinished": 1,
+      "false_completions": 0,
+      "duplicate_deliveries": 0,
+      "invariant_violations": [],
+      "messages_sent": 101,
+      "message_bytes": 17963,
+      "messages_by_kind": {
+        "STATUS": 58,
+        "ASSIGN": 8,
+        "ACCEPT": 7,
+        "COMPLETE": 7,
+        "CHARGE_REQUEST": 7,
+        "CHARGE_GRANT": 7,
+        "CHARGE_RELEASE": 7
+      },
+      "messages_dropped": 1,
+      "allocation_rounds": 0,
+      "retries": 0,
+      "mean_assignment_delay": 62.25,
+      "mean_tardiness": 19.428571428571427,
+      "mission_makespan": 273,
+      "actual_makespan": 272,
+      "distance": 190,
+      "charge_wait_ticks": 57,
+      "mean_charge_wait": 6.142857142857143,
+      "max_charge_wait": 20,
+      "charge_wait_std": 0.4583333333333335,
+      "charge_wait_jain": 0.9959733777038271,
+      "charge_requests_served": 7,
+      "charge_requests_pending": 0,
+      "max_pending_charge_age": 0,
+      "max_charger_owners": 1,
+      "fault_injected": true,
+      "fault_started_at": 1,
+      "fault_ended_at": null,
+      "recovery_ticks": null,
+      "blocked_events": 0,
+      "tasks": [
+        {
+          "id": "T001",
+          "status": "offered",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 1,
+          "completed_at": null,
+          "delivered_at": null,
+          "reason": null
+        },
+        {
+          "id": "T002",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 70,
+          "completed_at": 97,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T003",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 73,
+          "completed_at": 102,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T004",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 150,
+          "completed_at": 183,
+          "delivered_at": 167,
+          "reason": null
+        },
+        {
+          "id": "T005",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 123,
+          "completed_at": 148,
+          "delivered_at": 136,
+          "reason": null
+        },
+        {
+          "id": "T006",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 173,
+          "completed_at": 206,
+          "delivered_at": 193,
+          "reason": null
+        },
+        {
+          "id": "T007",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 215,
+          "completed_at": 252,
+          "delivered_at": 234,
+          "reason": null
+        },
+        {
+          "id": "T008",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 246,
+          "completed_at": 273,
+          "delivered_at": 264,
+          "reason": null
+        }
+      ],
+      "robots": [
+        {
+          "id": "R01",
+          "state": "idle",
+          "battery": 60,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 0,
+          "charge_wait_ticks": 0,
+          "mean_charge_wait": null
+        },
+        {
+          "id": "R02",
+          "state": "idle",
+          "battery": 90,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 100,
+          "charge_wait_ticks": 31,
+          "mean_charge_wait": 5.75
+        },
+        {
+          "id": "R03",
+          "state": "idle",
+          "battery": 120,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 90,
+          "charge_wait_ticks": 26,
+          "mean_charge_wait": 6.666666666666667
+        }
+      ]
+    },
+    "events": [
+      {
+        "actor": "fault_controller",
+        "event": "fault_injected",
+        "fault": "drop_assign",
+        "target": "R01",
+        "tick": 1
+      },
+      {
+        "actor": "dispatcher",
+        "event": "message_dropped",
+        "sequence": 4,
+        "tick": 1
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T002",
+        "tick": 88
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T003",
+        "tick": 88
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T002",
+        "tick": 97,
+        "verified": true
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T003",
+        "tick": 102,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T005",
+        "tick": 136
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T005",
+        "tick": 148,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T004",
+        "tick": 167
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T004",
+        "tick": 183,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T006",
+        "tick": 193
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T006",
+        "tick": 206,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T007",
+        "tick": 234
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T007",
+        "tick": 252,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T008",
+        "tick": 264
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T008",
+        "tick": 273,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "run_id": "lr4-0018",
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "drop_assign",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "summary": {
+      "scenario": "faults-s0",
+      "input_sha256": "c0a58f216e8937f3609b3b1b0889c21586be1b64347abcc320608cc0a09bfbc2",
+      "config": {
+        "allocation": "central",
+        "charging": "priority",
+        "protected": true,
+        "fault": "drop_assign",
+        "delay": 1,
+        "bid_window": 3,
+        "ack_timeout": 8,
+        "heartbeat_timeout": 15,
+        "max_attempts": 5,
+        "aging_weight": 20,
+        "fault_start": 20,
+        "outage_duration": 40,
+        "snapshot_interval": 10
+      },
+      "finished": true,
+      "ticks": 297,
+      "tasks_total": 8,
+      "tasks_completed": 8,
+      "tasks_delivered": 8,
+      "tasks_unassignable": 0,
+      "tasks_failed": 0,
+      "tasks_unfinished": 0,
+      "false_completions": 0,
+      "duplicate_deliveries": 0,
+      "invariant_violations": [],
+      "messages_sent": 307,
+      "message_bytes": 54707,
+      "messages_by_kind": {
+        "STATUS": 234,
+        "ASSIGN": 9,
+        "ACCEPT": 8,
+        "COMPLETE": 8,
+        "CHARGE_REQUEST": 32,
+        "CHARGE_GRANT": 8,
+        "CHARGE_RELEASE": 8
+      },
+      "messages_dropped": 1,
+      "allocation_rounds": 0,
+      "retries": 1,
+      "mean_assignment_delay": 41.375,
+      "mean_tardiness": 6.125,
+      "mission_makespan": 231,
+      "actual_makespan": 230,
+      "distance": 220,
+      "charge_wait_ticks": 176,
+      "mean_charge_wait": 20,
+      "max_charge_wait": 38,
+      "charge_wait_std": 2.721655269759086,
+      "charge_wait_jain": 0.9830656741631345,
+      "charge_requests_served": 8,
+      "charge_requests_pending": 0,
+      "max_pending_charge_age": 0,
+      "max_charger_owners": 1,
+      "fault_injected": true,
+      "fault_started_at": 1,
+      "fault_ended_at": null,
+      "recovery_ticks": null,
+      "blocked_events": 0,
+      "tasks": [
+        {
+          "id": "T001",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 2,
+          "rounds": 0,
+          "first_assigned_at": 1,
+          "completed_at": 44,
+          "delivered_at": 28,
+          "reason": null
+        },
+        {
+          "id": "T002",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 70,
+          "completed_at": 97,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T003",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 73,
+          "completed_at": 102,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T004",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 150,
+          "completed_at": 183,
+          "delivered_at": 167,
+          "reason": null
+        },
+        {
+          "id": "T005",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 123,
+          "completed_at": 148,
+          "delivered_at": 136,
+          "reason": null
+        },
+        {
+          "id": "T006",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 82,
+          "completed_at": 115,
+          "delivered_at": 102,
+          "reason": null
+        },
+        {
+          "id": "T007",
+          "status": "completed",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 181,
+          "completed_at": 218,
+          "delivered_at": 200,
+          "reason": null
+        },
+        {
+          "id": "T008",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 204,
+          "completed_at": 231,
+          "delivered_at": 222,
+          "reason": null
+        }
+      ],
+      "robots": [
+        {
+          "id": "R01",
+          "state": "idle",
+          "battery": 60,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 94,
+          "charge_wait_ticks": 56,
+          "mean_charge_wait": 16.666666666666668
+        },
+        {
+          "id": "R02",
+          "state": "idle",
+          "battery": 90,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 70,
+          "charge_wait_ticks": 76,
+          "mean_charge_wait": 23.333333333333332
+        },
+        {
+          "id": "R03",
+          "state": "idle",
+          "battery": 120,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 56,
+          "charge_wait_ticks": 44,
+          "mean_charge_wait": 20
+        }
+      ]
+    },
+    "events": [
+      {
+        "actor": "fault_controller",
+        "event": "fault_injected",
+        "fault": "drop_assign",
+        "target": "R01",
+        "tick": 1
+      },
+      {
+        "actor": "dispatcher",
+        "event": "message_dropped",
+        "sequence": 4,
+        "tick": 1
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_retry",
+        "reason": "ack_timeout",
+        "status": "pending",
+        "task_id": "T001",
+        "tick": 9
+      },
+      {
+        "actor": "world",
+        "attempt": 2,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T001",
+        "tick": 28
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 2,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T001",
+        "tick": 44,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T002",
+        "tick": 88
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T003",
+        "tick": 88
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T002",
+        "tick": 97,
+        "verified": true
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T003",
+        "tick": 102,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T006",
+        "tick": 102
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T006",
+        "tick": 115,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T005",
+        "tick": 136
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T005",
+        "tick": 148,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T004",
+        "tick": 167
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T004",
+        "tick": 183,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R01",
+        "task_id": "T007",
+        "tick": 200
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R01",
+        "source": "message",
+        "task_id": "T007",
+        "tick": 218,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T008",
+        "tick": 222
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T008",
+        "tick": 231,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "run_id": "lr4-0011",
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": false,
+      "fault": "robot_outage",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": -1,
+      "snapshot_interval": 10
+    },
+    "summary": {
+      "scenario": "faults-s0",
+      "input_sha256": "c0a58f216e8937f3609b3b1b0889c21586be1b64347abcc320608cc0a09bfbc2",
+      "config": {
+        "allocation": "central",
+        "charging": "priority",
+        "protected": false,
+        "fault": "robot_outage",
+        "delay": 1,
+        "bid_window": 3,
+        "ack_timeout": 8,
+        "heartbeat_timeout": 15,
+        "max_attempts": 5,
+        "aging_weight": 20,
+        "fault_start": 20,
+        "outage_duration": -1,
+        "snapshot_interval": 10
+      },
+      "finished": false,
+      "ticks": 800,
+      "tasks_total": 8,
+      "tasks_completed": 7,
+      "tasks_delivered": 7,
+      "tasks_unassignable": 0,
+      "tasks_failed": 0,
+      "tasks_unfinished": 1,
+      "false_completions": 0,
+      "duplicate_deliveries": 0,
+      "invariant_violations": [],
+      "messages_sent": 103,
+      "message_bytes": 18291,
+      "messages_by_kind": {
+        "STATUS": 59,
+        "ASSIGN": 8,
+        "ACCEPT": 8,
+        "COMPLETE": 7,
+        "CHARGE_REQUEST": 7,
+        "CHARGE_GRANT": 7,
+        "CHARGE_RELEASE": 7
+      },
+      "messages_dropped": 0,
+      "allocation_rounds": 0,
+      "retries": 0,
+      "mean_assignment_delay": 62.25,
+      "mean_tardiness": 19.428571428571427,
+      "mission_makespan": 273,
+      "actual_makespan": 272,
+      "distance": 192,
+      "charge_wait_ticks": 57,
+      "mean_charge_wait": 6.142857142857143,
+      "max_charge_wait": 20,
+      "charge_wait_std": 0.4583333333333335,
+      "charge_wait_jain": 0.9959733777038271,
+      "charge_requests_served": 7,
+      "charge_requests_pending": 0,
+      "max_pending_charge_age": 0,
+      "max_charger_owners": 1,
+      "fault_injected": true,
+      "fault_started_at": 4,
+      "fault_ended_at": null,
+      "recovery_ticks": null,
+      "blocked_events": 0,
+      "tasks": [
+        {
+          "id": "T001",
+          "status": "active",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 1,
+          "completed_at": null,
+          "delivered_at": null,
+          "reason": null
+        },
+        {
+          "id": "T002",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 70,
+          "completed_at": 97,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T003",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 73,
+          "completed_at": 102,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T004",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 150,
+          "completed_at": 183,
+          "delivered_at": 167,
+          "reason": null
+        },
+        {
+          "id": "T005",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 123,
+          "completed_at": 148,
+          "delivered_at": 136,
+          "reason": null
+        },
+        {
+          "id": "T006",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 173,
+          "completed_at": 206,
+          "delivered_at": 193,
+          "reason": null
+        },
+        {
+          "id": "T007",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 215,
+          "completed_at": 252,
+          "delivered_at": 234,
+          "reason": null
+        },
+        {
+          "id": "T008",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 246,
+          "completed_at": 273,
+          "delivered_at": 264,
+          "reason": null
+        }
+      ],
+      "robots": [
+        {
+          "id": "R01",
+          "state": "to_pickup",
+          "battery": 58,
+          "position": [
+            2,
+            0
+          ],
+          "distance": 2,
+          "charge_wait_ticks": 0,
+          "mean_charge_wait": null
+        },
+        {
+          "id": "R02",
+          "state": "idle",
+          "battery": 90,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 100,
+          "charge_wait_ticks": 31,
+          "mean_charge_wait": 5.75
+        },
+        {
+          "id": "R03",
+          "state": "idle",
+          "battery": 120,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 90,
+          "charge_wait_ticks": 26,
+          "mean_charge_wait": 6.666666666666667
+        }
+      ]
+    },
+    "events": [
+      {
+        "actor": "fault_controller",
+        "event": "fault_injected",
+        "fault": "robot_outage",
+        "target": "R01",
+        "tick": 4
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T002",
+        "tick": 88
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T003",
+        "tick": 88
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T002",
+        "tick": 97,
+        "verified": true
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T003",
+        "tick": 102,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T005",
+        "tick": 136
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T005",
+        "tick": 148,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T004",
+        "tick": 167
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T004",
+        "tick": 183,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T006",
+        "tick": 193
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T006",
+        "tick": 206,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T007",
+        "tick": 234
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T007",
+        "tick": 252,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T008",
+        "tick": 264
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T008",
+        "tick": 273,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "run_id": "lr4-0024",
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "robot_outage",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": -1,
+      "snapshot_interval": 10
+    },
+    "summary": {
+      "scenario": "faults-s0",
+      "input_sha256": "c0a58f216e8937f3609b3b1b0889c21586be1b64347abcc320608cc0a09bfbc2",
+      "config": {
+        "allocation": "central",
+        "charging": "priority",
+        "protected": true,
+        "fault": "robot_outage",
+        "delay": 1,
+        "bid_window": 3,
+        "ack_timeout": 8,
+        "heartbeat_timeout": 15,
+        "max_attempts": 5,
+        "aging_weight": 20,
+        "fault_start": 20,
+        "outage_duration": -1,
+        "snapshot_interval": 10
+      },
+      "finished": false,
+      "ticks": 800,
+      "tasks_total": 8,
+      "tasks_completed": 7,
+      "tasks_delivered": 7,
+      "tasks_unassignable": 0,
+      "tasks_failed": 0,
+      "tasks_unfinished": 1,
+      "false_completions": 0,
+      "duplicate_deliveries": 0,
+      "invariant_violations": [],
+      "messages_sent": 422,
+      "message_bytes": 74669,
+      "messages_by_kind": {
+        "STATUS": 372,
+        "ASSIGN": 8,
+        "ACCEPT": 8,
+        "COMPLETE": 7,
+        "CHARGE_REQUEST": 13,
+        "CHARGE_GRANT": 7,
+        "CHARGE_RELEASE": 7
+      },
+      "messages_dropped": 0,
+      "allocation_rounds": 0,
+      "retries": 0,
+      "mean_assignment_delay": 62.25,
+      "mean_tardiness": 19.428571428571427,
+      "mission_makespan": 273,
+      "actual_makespan": 272,
+      "distance": 192,
+      "charge_wait_ticks": 57,
+      "mean_charge_wait": 6.142857142857143,
+      "max_charge_wait": 20,
+      "charge_wait_std": 0.4583333333333335,
+      "charge_wait_jain": 0.9959733777038271,
+      "charge_requests_served": 7,
+      "charge_requests_pending": 0,
+      "max_pending_charge_age": 0,
+      "max_charger_owners": 1,
+      "fault_injected": true,
+      "fault_started_at": 4,
+      "fault_ended_at": null,
+      "recovery_ticks": null,
+      "blocked_events": 0,
+      "tasks": [
+        {
+          "id": "T001",
+          "status": "active",
+          "assignee": "R01",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 1,
+          "completed_at": null,
+          "delivered_at": null,
+          "reason": null
+        },
+        {
+          "id": "T002",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 70,
+          "completed_at": 97,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T003",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 73,
+          "completed_at": 102,
+          "delivered_at": 88,
+          "reason": null
+        },
+        {
+          "id": "T004",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 150,
+          "completed_at": 183,
+          "delivered_at": 167,
+          "reason": null
+        },
+        {
+          "id": "T005",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 123,
+          "completed_at": 148,
+          "delivered_at": 136,
+          "reason": null
+        },
+        {
+          "id": "T006",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 173,
+          "completed_at": 206,
+          "delivered_at": 193,
+          "reason": null
+        },
+        {
+          "id": "T007",
+          "status": "completed",
+          "assignee": "R03",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 215,
+          "completed_at": 252,
+          "delivered_at": 234,
+          "reason": null
+        },
+        {
+          "id": "T008",
+          "status": "completed",
+          "assignee": "R02",
+          "attempts": 1,
+          "rounds": 0,
+          "first_assigned_at": 246,
+          "completed_at": 273,
+          "delivered_at": 264,
+          "reason": null
+        }
+      ],
+      "robots": [
+        {
+          "id": "R01",
+          "state": "to_pickup",
+          "battery": 58,
+          "position": [
+            2,
+            0
+          ],
+          "distance": 2,
+          "charge_wait_ticks": 0,
+          "mean_charge_wait": null
+        },
+        {
+          "id": "R02",
+          "state": "idle",
+          "battery": 90,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 100,
+          "charge_wait_ticks": 31,
+          "mean_charge_wait": 5.75
+        },
+        {
+          "id": "R03",
+          "state": "idle",
+          "battery": 120,
+          "position": [
+            0,
+            0
+          ],
+          "distance": 90,
+          "charge_wait_ticks": 26,
+          "mean_charge_wait": 6.666666666666667
+        }
+      ]
+    },
+    "events": [
+      {
+        "actor": "fault_controller",
+        "event": "fault_injected",
+        "fault": "robot_outage",
+        "target": "R01",
+        "tick": 4
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T002",
+        "tick": 88
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T003",
+        "tick": 88
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T002",
+        "tick": 97,
+        "verified": true
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T003",
+        "tick": 102,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T005",
+        "tick": 136
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T005",
+        "tick": 148,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T004",
+        "tick": 167
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T004",
+        "tick": 183,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T006",
+        "tick": 193
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T006",
+        "tick": 206,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R03",
+        "task_id": "T007",
+        "tick": 234
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R03",
+        "source": "message",
+        "task_id": "T007",
+        "tick": 252,
+        "verified": true
+      },
+      {
+        "actor": "world",
+        "attempt": 1,
+        "event": "delivered",
+        "robot": "R02",
+        "task_id": "T008",
+        "tick": 264
+      },
+      {
+        "actor": "dispatcher",
+        "attempt": 1,
+        "event": "task_completed",
+        "robot": "R02",
+        "source": "message",
+        "task_id": "T008",
+        "tick": 273,
+        "verified": true
+      }
+    ]
+  }
+]

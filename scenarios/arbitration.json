@@ -1,0 +1,366 @@
+{
+  "name": "burst-n10-q20-s0-limited",
+  "width": 12,
+  "height": 8,
+  "home": [
+    0,
+    0
+  ],
+  "charger_slots": 2,
+  "charge_rate": 2,
+  "reserve": 2,
+  "robots": [
+    {
+      "id": "R01",
+      "capacity": 2,
+      "battery": 60
+    },
+    {
+      "id": "R02",
+      "capacity": 5,
+      "battery": 90
+    },
+    {
+      "id": "R03",
+      "capacity": 8,
+      "battery": 120
+    },
+    {
+      "id": "R04",
+      "capacity": 2,
+      "battery": 60
+    },
+    {
+      "id": "R05",
+      "capacity": 5,
+      "battery": 90
+    },
+    {
+      "id": "R06",
+      "capacity": 8,
+      "battery": 120
+    },
+    {
+      "id": "R07",
+      "capacity": 2,
+      "battery": 60
+    },
+    {
+      "id": "R08",
+      "capacity": 5,
+      "battery": 90
+    },
+    {
+      "id": "R09",
+      "capacity": 8,
+      "battery": 120
+    },
+    {
+      "id": "R10",
+      "capacity": 2,
+      "battery": 60
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T001",
+      "pickup": [
+        6,
+        6
+      ],
+      "dropoff": [
+        0,
+        4
+      ],
+      "weight": 8,
+      "release": 0,
+      "priority": 1,
+      "deadline": 60
+    },
+    {
+      "id": "T002",
+      "pickup": [
+        4,
+        7
+      ],
+      "dropoff": [
+        5,
+        3
+      ],
+      "weight": 3,
+      "release": 0,
+      "priority": 1,
+      "deadline": 60
+    },
+    {
+      "id": "T003",
+      "pickup": [
+        2,
+        1
+      ],
+      "dropoff": [
+        9,
+        4
+      ],
+      "weight": 3,
+      "release": 0,
+      "priority": 1,
+      "deadline": 60
+    },
+    {
+      "id": "T004",
+      "pickup": [
+        1,
+        1
+      ],
+      "dropoff": [
+        10,
+        5
+      ],
+      "weight": 8,
+      "release": 0,
+      "priority": 2,
+      "deadline": 60
+    },
+    {
+      "id": "T005",
+      "pickup": [
+        1,
+        5
+      ],
+      "dropoff": [
+        6,
+        5
+      ],
+      "weight": 4,
+      "release": 0,
+      "priority": 2,
+      "deadline": 60
+    },
+    {
+      "id": "T006",
+      "pickup": [
+        7,
+        7
+      ],
+      "dropoff": [
+        8,
+        4
+      ],
+      "weight": 1,
+      "release": 0,
+      "priority": 2,
+      "deadline": 60
+    },
+    {
+      "id": "T007",
+      "pickup": [
+        0,
+        1
+      ],
+      "dropoff": [
+        11,
+        6
+      ],
+      "weight": 1,
+      "release": 0,
+      "priority": 2,
+      "deadline": 60
+    },
+    {
+      "id": "T008",
+      "pickup": [
+        7,
+        5
+      ],
+      "dropoff": [
+        3,
+        5
+      ],
+      "weight": 2,
+      "release": 0,
+      "priority": 0,
+      "deadline": 60
+    },
+    {
+      "id": "T009",
+      "pickup": [
+        9,
+        3
+      ],
+      "dropoff": [
+        3,
+        2
+      ],
+      "weight": 8,
+      "release": 0,
+      "priority": 0,
+      "deadline": 60
+    },
+    {
+      "id": "T010",
+      "pickup": [
+        1,
+        5
+      ],
+      "dropoff": [
+        8,
+        7
+      ],
+      "weight": 2,
+      "release": 0,
+      "priority": 1,
+      "deadline": 60
+    },
+    {
+      "id": "T011",
+      "pickup": [
+        8,
+        4
+      ],
+      "dropoff": [
+        11,
+        1
+      ],
+      "weight": 6,
+      "release": 0,
+      "priority": 2,
+      "deadline": 60
+    },
+    {
+      "id": "T012",
+      "pickup": [
+        3,
+        4
+      ],
+      "dropoff": [
+        7,
+        1
+      ],
+      "weight": 7,
+      "release": 0,
+      "priority": 1,
+      "deadline": 60
+    },
+    {
+      "id": "T013",
+      "pickup": [
+        9,
+        3
+      ],
+      "dropoff": [
+        4,
+        2
+      ],
+      "weight": 4,
+      "release": 0,
+      "priority": 0,
+      "deadline": 60
+    },
+    {
+      "id": "T014",
+      "pickup": [
+        0,
+        4
+      ],
+      "dropoff": [
+        7,
+        1
+      ],
+      "weight": 2,
+      "release": 0,
+      "priority": 2,
+      "deadline": 60
+    },
+    {
+      "id": "T015",
+      "pickup": [
+        2,
+        2
+      ],
+      "dropoff": [
+        0,
+        1
+      ],
+      "weight": 7,
+      "release": 0,
+      "priority": 2,
+      "deadline": 60
+    },
+    {
+      "id": "T016",
+      "pickup": [
+        8,
+        4
+      ],
+      "dropoff": [
+        8,
+        3
+      ],
+      "weight": 4,
+      "release": 0,
+      "priority": 2,
+      "deadline": 60
+    },
+    {
+      "id": "T017",
+      "pickup": [
+        9,
+        6
+      ],
+      "dropoff": [
+        9,
+        4
+      ],
+      "weight": 8,
+      "release": 0,
+      "priority": 1,
+      "deadline": 60
+    },
+    {
+      "id": "T018",
+      "pickup": [
+        10,
+        5
+      ],
+      "dropoff": [
+        1,
+        5
+      ],
+      "weight": 2,
+      "release": 0,
+      "priority": 1,
+      "deadline": 60
+    },
+    {
+      "id": "T019",
+      "pickup": [
+        9,
+        5
+      ],
+      "dropoff": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "release": 0,
+      "priority": 2,
+      "deadline": 60
+    },
+    {
+      "id": "T020",
+      "pickup": [
+        4,
+        1
+      ],
+      "dropoff": [
+        11,
+        3
+      ],
+      "weight": 6,
+      "release": 0,
+      "priority": 0,
+      "deadline": 60
+    }
+  ]
+}

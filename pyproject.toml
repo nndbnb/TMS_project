@@ -1,7 +1,7 @@
 [project]
 name = "tms-warehouse"
-version = "0.1.0"
-description = "ЛР1: спецификация и прототип складской многоагентной системы"
+version = "0.2.0"
+description = "ЛР1–ЛР4: складская МАС, координация, арбитраж и надёжность"
 requires-python = ">=3.11"
 dependencies = []
 

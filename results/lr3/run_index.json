@@ -1,0 +1,4862 @@
+[
+  {
+    "run_id": "lr3-0000",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "c209c2e57878d97ba4b0f4c856697d44843145d2aae54a63c5aabe96568dbd79"
+  },
+  {
+    "run_id": "lr3-0001",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "c209c2e57878d97ba4b0f4c856697d44843145d2aae54a63c5aabe96568dbd79"
+  },
+  {
+    "run_id": "lr3-0002",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "4af140536e076406fd45ca1382fa905826a1a06fe14f1e036096472457df6edd"
+  },
+  {
+    "run_id": "lr3-0003",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "4af140536e076406fd45ca1382fa905826a1a06fe14f1e036096472457df6edd"
+  },
+  {
+    "run_id": "lr3-0004",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6e318b927f211f2709fe2941f728ac802adafdb4281b09957d06a2b479910c86"
+  },
+  {
+    "run_id": "lr3-0005",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6e318b927f211f2709fe2941f728ac802adafdb4281b09957d06a2b479910c86"
+  },
+  {
+    "run_id": "lr3-0006",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "8ed5211f02326499623ff84fd4b1d8ac14876512a3463994663125be4de24110"
+  },
+  {
+    "run_id": "lr3-0007",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "8ed5211f02326499623ff84fd4b1d8ac14876512a3463994663125be4de24110"
+  },
+  {
+    "run_id": "lr3-0008",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "83b8df16ecca2dc2f9e94d48055eea21406bba3a680bae769a62e97a773f3b1c"
+  },
+  {
+    "run_id": "lr3-0009",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "83b8df16ecca2dc2f9e94d48055eea21406bba3a680bae769a62e97a773f3b1c"
+  },
+  {
+    "run_id": "lr3-0010",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "83793d312e928a538da048f2c376cb75d4e8768d555fff6d7455065fcdbd4183"
+  },
+  {
+    "run_id": "lr3-0011",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "83793d312e928a538da048f2c376cb75d4e8768d555fff6d7455065fcdbd4183"
+  },
+  {
+    "run_id": "lr3-0012",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "b404f47ab9a97066035386ac8363a887002bbf14007f5e2e915ffb853bdd46b5"
+  },
+  {
+    "run_id": "lr3-0013",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "b404f47ab9a97066035386ac8363a887002bbf14007f5e2e915ffb853bdd46b5"
+  },
+  {
+    "run_id": "lr3-0014",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "5f2630a6152a26c7b18eab59d964a39de485e44df947bd0c9f72d042836d5f5d"
+  },
+  {
+    "run_id": "lr3-0015",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "5f2630a6152a26c7b18eab59d964a39de485e44df947bd0c9f72d042836d5f5d"
+  },
+  {
+    "run_id": "lr3-0016",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "ee83fb6be4f6574a50c77fe7c8f479f962fd1e1ac0b2600bd7e3033b75199470"
+  },
+  {
+    "run_id": "lr3-0017",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "ee83fb6be4f6574a50c77fe7c8f479f962fd1e1ac0b2600bd7e3033b75199470"
+  },
+  {
+    "run_id": "lr3-0018",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "cda169f7cbcbbd4952123e46a1d50677dffe6f8a858b3be37480f49eb8a2d4bf"
+  },
+  {
+    "run_id": "lr3-0019",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "scarce",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "cda169f7cbcbbd4952123e46a1d50677dffe6f8a858b3be37480f49eb8a2d4bf"
+  },
+  {
+    "run_id": "lr3-0020",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "2372ca61e193e9372f8aca8e32c7f79e81a386cec073897d83630105a719e718"
+  },
+  {
+    "run_id": "lr3-0021",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "2372ca61e193e9372f8aca8e32c7f79e81a386cec073897d83630105a719e718"
+  },
+  {
+    "run_id": "lr3-0022",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "46937d108bd239e08480088ebe9d92d74da5f42e2aecc752cd06eb9f3f28f53b"
+  },
+  {
+    "run_id": "lr3-0023",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "46937d108bd239e08480088ebe9d92d74da5f42e2aecc752cd06eb9f3f28f53b"
+  },
+  {
+    "run_id": "lr3-0024",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "36e68c6fb01951d567262a2705cbf1f878ad7d33ad7a3085d3429fa237fc60d1"
+  },
+  {
+    "run_id": "lr3-0025",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "36e68c6fb01951d567262a2705cbf1f878ad7d33ad7a3085d3429fa237fc60d1"
+  },
+  {
+    "run_id": "lr3-0026",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "2378fd460e93c48cdc3baa322392d721154ac8c9bd1425f4843a6805a56da235"
+  },
+  {
+    "run_id": "lr3-0027",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "2378fd460e93c48cdc3baa322392d721154ac8c9bd1425f4843a6805a56da235"
+  },
+  {
+    "run_id": "lr3-0028",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "10558f4e9f8e7d9d6467a22bce2d211ee2462e73279b3b92cec4965dca1065db"
+  },
+  {
+    "run_id": "lr3-0029",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "10558f4e9f8e7d9d6467a22bce2d211ee2462e73279b3b92cec4965dca1065db"
+  },
+  {
+    "run_id": "lr3-0030",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "88ac81ab539ad5ae75c8243ce94f47dd03d7458b8b816d744522437f44dc6b26"
+  },
+  {
+    "run_id": "lr3-0031",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "88ac81ab539ad5ae75c8243ce94f47dd03d7458b8b816d744522437f44dc6b26"
+  },
+  {
+    "run_id": "lr3-0032",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "ef2cf85c9fe8a212cbb8b1a297c80f1c156da100b8c18199ee436dee7ce20330"
+  },
+  {
+    "run_id": "lr3-0033",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "ef2cf85c9fe8a212cbb8b1a297c80f1c156da100b8c18199ee436dee7ce20330"
+  },
+  {
+    "run_id": "lr3-0034",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "57c91e0df86f486ea112f0da7dd3fa71ae24df3786c96db4325bb0cc9caa22dc"
+  },
+  {
+    "run_id": "lr3-0035",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "57c91e0df86f486ea112f0da7dd3fa71ae24df3786c96db4325bb0cc9caa22dc"
+  },
+  {
+    "run_id": "lr3-0036",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "d5993fec14c3e0d68deea91d95d9886ccdbe1445326d8c885b34ea2edc15b45d"
+  },
+  {
+    "run_id": "lr3-0037",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "d5993fec14c3e0d68deea91d95d9886ccdbe1445326d8c885b34ea2edc15b45d"
+  },
+  {
+    "run_id": "lr3-0038",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "43d85a410fa29b794f1af162fda184d019b2c0ea470bad036aa22e86e0b57aa6"
+  },
+  {
+    "run_id": "lr3-0039",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "limited",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "43d85a410fa29b794f1af162fda184d019b2c0ea470bad036aa22e86e0b57aa6"
+  },
+  {
+    "run_id": "lr3-0040",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "5e3f2f65215a9ab3c3c2de6d081202977f6a76f3dc0664fe7a547c01f7328c68"
+  },
+  {
+    "run_id": "lr3-0041",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "5e3f2f65215a9ab3c3c2de6d081202977f6a76f3dc0664fe7a547c01f7328c68"
+  },
+  {
+    "run_id": "lr3-0042",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6f40a9a213c4ce7dab7e51e3d2bea03a4c9138445fbee26b32f868bce79b77a7"
+  },
+  {
+    "run_id": "lr3-0043",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6f40a9a213c4ce7dab7e51e3d2bea03a4c9138445fbee26b32f868bce79b77a7"
+  },
+  {
+    "run_id": "lr3-0044",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "3823ea425927cb79eb85f31135cc015b36c6f787083eeac5a8d39ffe967dd865"
+  },
+  {
+    "run_id": "lr3-0045",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "3823ea425927cb79eb85f31135cc015b36c6f787083eeac5a8d39ffe967dd865"
+  },
+  {
+    "run_id": "lr3-0046",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "3da789d8ca65c424d8af824b5fded420f1bb3ef58ecafe95abc7166d10d06e95"
+  },
+  {
+    "run_id": "lr3-0047",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "3da789d8ca65c424d8af824b5fded420f1bb3ef58ecafe95abc7166d10d06e95"
+  },
+  {
+    "run_id": "lr3-0048",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "3ff8ee73bc912405daec9527504f4b306ecf33c8e3358c7abe9217003ccff001"
+  },
+  {
+    "run_id": "lr3-0049",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "3ff8ee73bc912405daec9527504f4b306ecf33c8e3358c7abe9217003ccff001"
+  },
+  {
+    "run_id": "lr3-0050",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6342244c29c67ab7860c1c23337615f366a4e464b83deaa89004ca620f0f0d02"
+  },
+  {
+    "run_id": "lr3-0051",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6342244c29c67ab7860c1c23337615f366a4e464b83deaa89004ca620f0f0d02"
+  },
+  {
+    "run_id": "lr3-0052",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "ff98bd7ad676330fbcb8494e5b2fd2ba7aa926a0770d4c9f1e5c9c26abe018f4"
+  },
+  {
+    "run_id": "lr3-0053",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "ff98bd7ad676330fbcb8494e5b2fd2ba7aa926a0770d4c9f1e5c9c26abe018f4"
+  },
+  {
+    "run_id": "lr3-0054",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "86a36dbc2abfd74042dc9b1aef0a394052d9e8a44d8b2bd34fef5ecf10bfc0e2"
+  },
+  {
+    "run_id": "lr3-0055",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "86a36dbc2abfd74042dc9b1aef0a394052d9e8a44d8b2bd34fef5ecf10bfc0e2"
+  },
+  {
+    "run_id": "lr3-0056",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "5bdec75b78801e97ffc7aa12706114d25251ae706582e0600c6684e3f45a4120"
+  },
+  {
+    "run_id": "lr3-0057",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "5bdec75b78801e97ffc7aa12706114d25251ae706582e0600c6684e3f45a4120"
+  },
+  {
+    "run_id": "lr3-0058",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "cd1d8ad34b2cf229159d5e98f000c6b274e08913b39b078da1ea1d033111107c"
+  },
+  {
+    "run_id": "lr3-0059",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 3,
+      "tasks": 20,
+      "profile": "ample",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "cd1d8ad34b2cf229159d5e98f000c6b274e08913b39b078da1ea1d033111107c"
+  },
+  {
+    "run_id": "lr3-0060",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "8bace0990d3808f62c525044fa3ef9cacd292ce5afef7ea1b446a81477af3b29"
+  },
+  {
+    "run_id": "lr3-0061",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "8bace0990d3808f62c525044fa3ef9cacd292ce5afef7ea1b446a81477af3b29"
+  },
+  {
+    "run_id": "lr3-0062",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "75d7dedf3aecad11bfeeec923e0cd477b646a6293574d4c3ebc49c1ad99c3a2d"
+  },
+  {
+    "run_id": "lr3-0063",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "75d7dedf3aecad11bfeeec923e0cd477b646a6293574d4c3ebc49c1ad99c3a2d"
+  },
+  {
+    "run_id": "lr3-0064",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "8bf447b958c87ec774e860c2ef56363cd4232a208c620062ff26c269ed086020"
+  },
+  {
+    "run_id": "lr3-0065",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "8bf447b958c87ec774e860c2ef56363cd4232a208c620062ff26c269ed086020"
+  },
+  {
+    "run_id": "lr3-0066",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "ac7618c7ebabe7f45d76800952fac233be116480f032ff4d62c3f4ee866e4292"
+  },
+  {
+    "run_id": "lr3-0067",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "ac7618c7ebabe7f45d76800952fac233be116480f032ff4d62c3f4ee866e4292"
+  },
+  {
+    "run_id": "lr3-0068",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "90f3241db6dee0927d5416cd9648c7735b33cd42c0b50ea74f597654e57aeb44"
+  },
+  {
+    "run_id": "lr3-0069",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "90f3241db6dee0927d5416cd9648c7735b33cd42c0b50ea74f597654e57aeb44"
+  },
+  {
+    "run_id": "lr3-0070",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "ba1bbb1da6f1853b2cd7e04fdee801eb484305890f9ecfbe6a097ccc90d9f0fe"
+  },
+  {
+    "run_id": "lr3-0071",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "ba1bbb1da6f1853b2cd7e04fdee801eb484305890f9ecfbe6a097ccc90d9f0fe"
+  },
+  {
+    "run_id": "lr3-0072",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "0faafe2878b9adceee9ca0effc8e81274926bb958d50f1ec91165728277a86f1"
+  },
+  {
+    "run_id": "lr3-0073",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "0faafe2878b9adceee9ca0effc8e81274926bb958d50f1ec91165728277a86f1"
+  },
+  {
+    "run_id": "lr3-0074",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "86ef8f753588c9bb01898c05a438a830dd6e75cf84cb985ea741c361d784918e"
+  },
+  {
+    "run_id": "lr3-0075",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "86ef8f753588c9bb01898c05a438a830dd6e75cf84cb985ea741c361d784918e"
+  },
+  {
+    "run_id": "lr3-0076",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "dab8bba6b21a92b3a69109f8a4b73ca872d8f15e2de20d74007eb236661c2364"
+  },
+  {
+    "run_id": "lr3-0077",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "dab8bba6b21a92b3a69109f8a4b73ca872d8f15e2de20d74007eb236661c2364"
+  },
+  {
+    "run_id": "lr3-0078",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "222fc9b6c41ef5f9af9e6a485ad90d393ab067071957ca111eb8e9011040b377"
+  },
+  {
+    "run_id": "lr3-0079",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "scarce",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "222fc9b6c41ef5f9af9e6a485ad90d393ab067071957ca111eb8e9011040b377"
+  },
+  {
+    "run_id": "lr3-0080",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "bc3e1664c86ed0578e3d80c9d84e655b11d7630332b306b8dd7291b51ee42d40"
+  },
+  {
+    "run_id": "lr3-0081",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "bc3e1664c86ed0578e3d80c9d84e655b11d7630332b306b8dd7291b51ee42d40"
+  },
+  {
+    "run_id": "lr3-0082",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "0a9834a904ab0454541b0f8df1af2c0f083ff91ebd8f534af53572d6c92868f6"
+  },
+  {
+    "run_id": "lr3-0083",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "0a9834a904ab0454541b0f8df1af2c0f083ff91ebd8f534af53572d6c92868f6"
+  },
+  {
+    "run_id": "lr3-0084",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "4a610a2cb27acc8ea9c99fcf1f69e2a47c22049296e8d2d523a248d2e94af70d"
+  },
+  {
+    "run_id": "lr3-0085",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "4a610a2cb27acc8ea9c99fcf1f69e2a47c22049296e8d2d523a248d2e94af70d"
+  },
+  {
+    "run_id": "lr3-0086",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "69d7a17091c54ff22da0b8158381c9c1338b30e8e28795fd538e7b4a468d87fb"
+  },
+  {
+    "run_id": "lr3-0087",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "69d7a17091c54ff22da0b8158381c9c1338b30e8e28795fd538e7b4a468d87fb"
+  },
+  {
+    "run_id": "lr3-0088",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6c2d3449922afa442cfcc7b77d15afbce3247c38a85c8c7a6893777f561b15ed"
+  },
+  {
+    "run_id": "lr3-0089",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6c2d3449922afa442cfcc7b77d15afbce3247c38a85c8c7a6893777f561b15ed"
+  },
+  {
+    "run_id": "lr3-0090",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "263369d920ebccd01db1336630e22c89e7f62e60d375fbfd0e970189ec5c008a"
+  },
+  {
+    "run_id": "lr3-0091",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "263369d920ebccd01db1336630e22c89e7f62e60d375fbfd0e970189ec5c008a"
+  },
+  {
+    "run_id": "lr3-0092",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "c9f6b49dbdaaf204aa33f543153ddfb316591d13862a890ba3e0cc9f99a18c1c"
+  },
+  {
+    "run_id": "lr3-0093",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "c9f6b49dbdaaf204aa33f543153ddfb316591d13862a890ba3e0cc9f99a18c1c"
+  },
+  {
+    "run_id": "lr3-0094",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "9a8f365c6d3ad0185a084f49dae7099e448ce3a6de6769d8bf266b9c63682acd"
+  },
+  {
+    "run_id": "lr3-0095",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "9a8f365c6d3ad0185a084f49dae7099e448ce3a6de6769d8bf266b9c63682acd"
+  },
+  {
+    "run_id": "lr3-0096",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "0258901efabccb63120df69038fa8e8240bd899423f5e50ed372e06531e47cb8"
+  },
+  {
+    "run_id": "lr3-0097",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "0258901efabccb63120df69038fa8e8240bd899423f5e50ed372e06531e47cb8"
+  },
+  {
+    "run_id": "lr3-0098",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "1ce5ba155d5fc66cc607659a4dd616d3cb7fe7cd2a37659e940d9af6ada65c35"
+  },
+  {
+    "run_id": "lr3-0099",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "limited",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "1ce5ba155d5fc66cc607659a4dd616d3cb7fe7cd2a37659e940d9af6ada65c35"
+  },
+  {
+    "run_id": "lr3-0100",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6633e408e1ad031840c6e52fe80142cdf63c62f4497e61b5e24fa0ef981d1f3b"
+  },
+  {
+    "run_id": "lr3-0101",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6633e408e1ad031840c6e52fe80142cdf63c62f4497e61b5e24fa0ef981d1f3b"
+  },
+  {
+    "run_id": "lr3-0102",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "19ee2fc4a4581928e4d59e720cf55c7af857912943e0d6f1c4de629047e8d26f"
+  },
+  {
+    "run_id": "lr3-0103",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "19ee2fc4a4581928e4d59e720cf55c7af857912943e0d6f1c4de629047e8d26f"
+  },
+  {
+    "run_id": "lr3-0104",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "197e1151c6fd9ce829d6763ec9fef48a334762e4c173f7070efc80f1ee862a36"
+  },
+  {
+    "run_id": "lr3-0105",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "197e1151c6fd9ce829d6763ec9fef48a334762e4c173f7070efc80f1ee862a36"
+  },
+  {
+    "run_id": "lr3-0106",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "739dd9151accec51ff2277b2cf9c2308eb0affd7d25cfce61cb63e993d5ef753"
+  },
+  {
+    "run_id": "lr3-0107",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "739dd9151accec51ff2277b2cf9c2308eb0affd7d25cfce61cb63e993d5ef753"
+  },
+  {
+    "run_id": "lr3-0108",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "79c5dbf953373975d5c09efab9dcef0ff6e74d5042b559803225ada485d8d2f0"
+  },
+  {
+    "run_id": "lr3-0109",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "79c5dbf953373975d5c09efab9dcef0ff6e74d5042b559803225ada485d8d2f0"
+  },
+  {
+    "run_id": "lr3-0110",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "b54498c93764a2f97fc629df7d5a6de94eea1f995749e714d9848ad177f347e5"
+  },
+  {
+    "run_id": "lr3-0111",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "b54498c93764a2f97fc629df7d5a6de94eea1f995749e714d9848ad177f347e5"
+  },
+  {
+    "run_id": "lr3-0112",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "7cbbb282c02fc2213ab099ae560afac10f2104cc919c96d7873c2cd73607af9f"
+  },
+  {
+    "run_id": "lr3-0113",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "7cbbb282c02fc2213ab099ae560afac10f2104cc919c96d7873c2cd73607af9f"
+  },
+  {
+    "run_id": "lr3-0114",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "3d0875d1278e43bca3f7a3270d005e2430e1f05346778064d0f72fd87f6f0c20"
+  },
+  {
+    "run_id": "lr3-0115",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "3d0875d1278e43bca3f7a3270d005e2430e1f05346778064d0f72fd87f6f0c20"
+  },
+  {
+    "run_id": "lr3-0116",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "e17e95dd0a1c60fd0d642ee229619c7bd44743652794a9d87ca3d9ceb40c11af"
+  },
+  {
+    "run_id": "lr3-0117",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "e17e95dd0a1c60fd0d642ee229619c7bd44743652794a9d87ca3d9ceb40c11af"
+  },
+  {
+    "run_id": "lr3-0118",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "4a94d7ba336db2b743e00e4b67778dbac586fe099ba8350358ebfdcf12a408ce"
+  },
+  {
+    "run_id": "lr3-0119",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 10,
+      "tasks": 100,
+      "profile": "ample",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "4a94d7ba336db2b743e00e4b67778dbac586fe099ba8350358ebfdcf12a408ce"
+  },
+  {
+    "run_id": "lr3-0120",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "abf28146bf8648ca70680329476e41a244bf418beb4995e683a536a3e80a1760"
+  },
+  {
+    "run_id": "lr3-0121",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "abf28146bf8648ca70680329476e41a244bf418beb4995e683a536a3e80a1760"
+  },
+  {
+    "run_id": "lr3-0122",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "0c5e46c47504257aa1554832da37e0835e1c2e96be33861c3309b5bb4435ddad"
+  },
+  {
+    "run_id": "lr3-0123",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "0c5e46c47504257aa1554832da37e0835e1c2e96be33861c3309b5bb4435ddad"
+  },
+  {
+    "run_id": "lr3-0124",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6a0d79d8ee2edc9a2969c534f7ef503aa0c4c495fc2fd0f0eeaed488c6e89276"
+  },
+  {
+    "run_id": "lr3-0125",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6a0d79d8ee2edc9a2969c534f7ef503aa0c4c495fc2fd0f0eeaed488c6e89276"
+  },
+  {
+    "run_id": "lr3-0126",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "07d866207a62222e0bf94dee6c75156475b513f40594a04a0e19ddf524b47818"
+  },
+  {
+    "run_id": "lr3-0127",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "07d866207a62222e0bf94dee6c75156475b513f40594a04a0e19ddf524b47818"
+  },
+  {
+    "run_id": "lr3-0128",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "d2adcc5e407a960f6ccc26069e8c163da7dcb263110dc8ad5fcbdf36b42f9d58"
+  },
+  {
+    "run_id": "lr3-0129",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "d2adcc5e407a960f6ccc26069e8c163da7dcb263110dc8ad5fcbdf36b42f9d58"
+  },
+  {
+    "run_id": "lr3-0130",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "f75c07f903cf64f3496c004d84053e444eb00fa6abe8a60873beeea34da4221a"
+  },
+  {
+    "run_id": "lr3-0131",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "f75c07f903cf64f3496c004d84053e444eb00fa6abe8a60873beeea34da4221a"
+  },
+  {
+    "run_id": "lr3-0132",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "8199bd533bde460a0f76542afe16e623de867db6eba34c5d8ef345e153affe84"
+  },
+  {
+    "run_id": "lr3-0133",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "8199bd533bde460a0f76542afe16e623de867db6eba34c5d8ef345e153affe84"
+  },
+  {
+    "run_id": "lr3-0134",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "123b2d473d0cb1c38ebf73f1eaeb7f0edf0797b858d444a0151a9945030faf68"
+  },
+  {
+    "run_id": "lr3-0135",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "123b2d473d0cb1c38ebf73f1eaeb7f0edf0797b858d444a0151a9945030faf68"
+  },
+  {
+    "run_id": "lr3-0136",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "8c1e8ea5ffc17e887bb9f595563880138dec115fc24bbfc44f00550a535e2b27"
+  },
+  {
+    "run_id": "lr3-0137",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "8c1e8ea5ffc17e887bb9f595563880138dec115fc24bbfc44f00550a535e2b27"
+  },
+  {
+    "run_id": "lr3-0138",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "8fabdc8f359c2b9d0ff2cca2bfbb74db2ec2840cdbb15d34e74fc2a45dfcdc38"
+  },
+  {
+    "run_id": "lr3-0139",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "scarce",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "8fabdc8f359c2b9d0ff2cca2bfbb74db2ec2840cdbb15d34e74fc2a45dfcdc38"
+  },
+  {
+    "run_id": "lr3-0140",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "aa2df8622b815a931da12be8d5191040258efce06385dd1789daf1f8b3b6aa5e"
+  },
+  {
+    "run_id": "lr3-0141",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "aa2df8622b815a931da12be8d5191040258efce06385dd1789daf1f8b3b6aa5e"
+  },
+  {
+    "run_id": "lr3-0142",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "9358b358307331423ec1a8efdcdb10d1d951d60fb077da8b127640c7e8614496"
+  },
+  {
+    "run_id": "lr3-0143",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "9358b358307331423ec1a8efdcdb10d1d951d60fb077da8b127640c7e8614496"
+  },
+  {
+    "run_id": "lr3-0144",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "1fcb1c45cdb635094708eaf959d2f225f3e2444d86266c4677ef075bc62d057f"
+  },
+  {
+    "run_id": "lr3-0145",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "1fcb1c45cdb635094708eaf959d2f225f3e2444d86266c4677ef075bc62d057f"
+  },
+  {
+    "run_id": "lr3-0146",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "9d189b7e4d6e29cb12bdadc34065524f0fd7342f8ec952fe7b808b18a69f54e2"
+  },
+  {
+    "run_id": "lr3-0147",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "9d189b7e4d6e29cb12bdadc34065524f0fd7342f8ec952fe7b808b18a69f54e2"
+  },
+  {
+    "run_id": "lr3-0148",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "352f0c4c6452841bf3992fd2f69ab09d91691f7af235d59e62e45b980534ede7"
+  },
+  {
+    "run_id": "lr3-0149",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "352f0c4c6452841bf3992fd2f69ab09d91691f7af235d59e62e45b980534ede7"
+  },
+  {
+    "run_id": "lr3-0150",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "63afd7d7b47a681f898f7b2956e5e4b75af3aebda98809570ef65ce708fddf0c"
+  },
+  {
+    "run_id": "lr3-0151",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "63afd7d7b47a681f898f7b2956e5e4b75af3aebda98809570ef65ce708fddf0c"
+  },
+  {
+    "run_id": "lr3-0152",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "41914df6e3ef905068c66ca45d06badb98b693153fcb975a8cdf2fe63f2d8186"
+  },
+  {
+    "run_id": "lr3-0153",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "41914df6e3ef905068c66ca45d06badb98b693153fcb975a8cdf2fe63f2d8186"
+  },
+  {
+    "run_id": "lr3-0154",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "cf72c127099147903cb0a47dd0aa6308d30ac2647231f9a1894757ade7d00964"
+  },
+  {
+    "run_id": "lr3-0155",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "cf72c127099147903cb0a47dd0aa6308d30ac2647231f9a1894757ade7d00964"
+  },
+  {
+    "run_id": "lr3-0156",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "a3085c223a8129782d4e022d4bc6847b0fa6ee7cdbfa43e7c244e9a35b425fdc"
+  },
+  {
+    "run_id": "lr3-0157",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "a3085c223a8129782d4e022d4bc6847b0fa6ee7cdbfa43e7c244e9a35b425fdc"
+  },
+  {
+    "run_id": "lr3-0158",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6118fc58ae9a72f5c02bcb6364d50ff027b2a3d8f44b307badb592ee6e29bb22"
+  },
+  {
+    "run_id": "lr3-0159",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "limited",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6118fc58ae9a72f5c02bcb6364d50ff027b2a3d8f44b307badb592ee6e29bb22"
+  },
+  {
+    "run_id": "lr3-0160",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "07190daf886f9afb166a47022b205af191c1c9cc45ff2c702ddbb80f08dccdec"
+  },
+  {
+    "run_id": "lr3-0161",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 0
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "07190daf886f9afb166a47022b205af191c1c9cc45ff2c702ddbb80f08dccdec"
+  },
+  {
+    "run_id": "lr3-0162",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "f13d543010c0ffdbf3c72770c93fe8b0673d586c6858e4106f95d088a62f5abe"
+  },
+  {
+    "run_id": "lr3-0163",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 1
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "f13d543010c0ffdbf3c72770c93fe8b0673d586c6858e4106f95d088a62f5abe"
+  },
+  {
+    "run_id": "lr3-0164",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6021a00fa152c6b8fbc5e83bced06ac867b7dee3c313af95fd6e832b29bbd23d"
+  },
+  {
+    "run_id": "lr3-0165",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 2
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "6021a00fa152c6b8fbc5e83bced06ac867b7dee3c313af95fd6e832b29bbd23d"
+  },
+  {
+    "run_id": "lr3-0166",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "805db626d7cb3147e5bb93426f187d6a4420e848ce65c8efd25f5be62144a9b4"
+  },
+  {
+    "run_id": "lr3-0167",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 3
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "805db626d7cb3147e5bb93426f187d6a4420e848ce65c8efd25f5be62144a9b4"
+  },
+  {
+    "run_id": "lr3-0168",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "f58c50d14b288aad2d9ebfb5b143488335236ad81b2e6a2cb9f0c821c6f9932f"
+  },
+  {
+    "run_id": "lr3-0169",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 4
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "f58c50d14b288aad2d9ebfb5b143488335236ad81b2e6a2cb9f0c821c6f9932f"
+  },
+  {
+    "run_id": "lr3-0170",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "57d3d1225044ad2fc906ab7468e59652354372ef3b2150dc9191e19a88dbf61b"
+  },
+  {
+    "run_id": "lr3-0171",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 5
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "57d3d1225044ad2fc906ab7468e59652354372ef3b2150dc9191e19a88dbf61b"
+  },
+  {
+    "run_id": "lr3-0172",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "5e4de6247de67cab0b2a416b9d4e18319f7eed20a7152e37755a79e9ce0527b1"
+  },
+  {
+    "run_id": "lr3-0173",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 6
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "5e4de6247de67cab0b2a416b9d4e18319f7eed20a7152e37755a79e9ce0527b1"
+  },
+  {
+    "run_id": "lr3-0174",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "f168716bcf85a7a5481fb341ee03559ae11cb4a9150375021caae435b305bd2a"
+  },
+  {
+    "run_id": "lr3-0175",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 7
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "f168716bcf85a7a5481fb341ee03559ae11cb4a9150375021caae435b305bd2a"
+  },
+  {
+    "run_id": "lr3-0176",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "ad19a97752d6cfd2fa11803597778040ccf107ed383ddc9f725c5cd67abd1b71"
+  },
+  {
+    "run_id": "lr3-0177",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 8
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "ad19a97752d6cfd2fa11803597778040ccf107ed383ddc9f725c5cd67abd1b71"
+  },
+  {
+    "run_id": "lr3-0178",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "fifo",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "4a94649c0f91f89dcb8ba74469b9fb5c786379b84e4360d3bd3adc3d8a59ed99"
+  },
+  {
+    "run_id": "lr3-0179",
+    "metadata": {
+      "lab": "lr3",
+      "robots": 30,
+      "tasks": 300,
+      "profile": "ample",
+      "seed": 9
+    },
+    "config": {
+      "allocation": "central",
+      "charging": "priority",
+      "protected": true,
+      "fault": "none",
+      "delay": 1,
+      "bid_window": 3,
+      "ack_timeout": 8,
+      "heartbeat_timeout": 15,
+      "max_attempts": 5,
+      "aging_weight": 20,
+      "fault_start": 20,
+      "outage_duration": 40,
+      "snapshot_interval": 10
+    },
+    "max_ticks": 20000,
+    "input_sha256": "4a94649c0f91f89dcb8ba74469b9fb5c786379b84e4360d3bd3adc3d8a59ed99"
+  }
+]

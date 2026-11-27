@@ -1,0 +1,2 @@
+# Optional: only for reproducing the static research figures.
+matplotlib>=3.8,<4
